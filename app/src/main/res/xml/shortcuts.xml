@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="generate"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_generate"
+        android:shortcutLongLabel="@string/shortcut_generate_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.qrmaster.app"
+            android:targetClass="com.qrmaster.app.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="scan"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_scan"
+        android:shortcutLongLabel="@string/shortcut_scan_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.qrmaster.app"
+            android:targetClass="com.qrmaster.app.MainActivity" />
+    </shortcut>
+</shortcuts>
